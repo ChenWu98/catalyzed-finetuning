@@ -1,0 +1,9 @@
+Third-party sources under Apache License 2.0
+
+SDPO
+The checkpoint merge in scripts/models.py and the math scorer in
+scripts/grading.py adapt the corresponding SDPO routines.
+
+QED-Nano
+third_party/proofbench.txt is the original proof grading prompt.
+https://github.com/CMU-AIRe/QED-Nano/blob/02a4699ed380f8e980a8d44c755b8bfd4e310718/eval/configs/prompts/proofbench.txt

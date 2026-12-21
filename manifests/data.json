@@ -1,0 +1,56 @@
+{
+  "repo": "ChenWu98/catalyzed-finetuning",
+  "files": {
+    "eval/alignment.json": {
+      "sha256": "fc6bf163a360405fdd83d116804ddcc1c6e47809f23b2f17f8a58efe824f9b0c",
+      "bytes": 208991,
+      "rows": 230
+    },
+    "eval/hard_math.json": {
+      "sha256": "9d06ebe29d773e0fa82f8c52f61e1400e4ef3c89b7632af246c1db9d16e5ddb5",
+      "bytes": 92501,
+      "rows": 141
+    },
+    "eval/proof.json": {
+      "sha256": "11d979d72b072ea9d52bf33f6cd06d5bb87fd19fec6a6e9896cca8e495a77cd9",
+      "bytes": 269683,
+      "rows": 90
+    },
+    "eval/science.json": {
+      "sha256": "dd50ee02c6947e8901ee1f6946edfc30da75182cec40290dfe402cc76403e12a",
+      "bytes": 155354,
+      "rows": 230
+    },
+    "train/alignment.parquet": {
+      "sha256": "cd1d64a4d23e557b2eef7c31124d81827b16c6c444aa4a3da8a5231764cd33dd",
+      "bytes": 20132118,
+      "rows": 39989
+    },
+    "train/dclm.parquet": {
+      "sha256": "42608e6a7907deaeca69210f2ce915c5f845639215369ef13ff640c9b94b72bd",
+      "bytes": 520211118,
+      "rows": 73243
+    },
+    "train/fineweb.parquet": {
+      "sha256": "39254f304162c163e74e9ff24001c6aa75ccc574f3603b620bde02541654241d",
+      "bytes": 525579673,
+      "rows": 73243
+    },
+    "train/hard_math.parquet": {
+      "sha256": "2db3f7fa46de971bbbf5f2b366a0650290d2bbf4d5430da87c57d509355fe87b",
+      "bytes": 13727444,
+      "rows": 1533
+    },
+    "train/proof.parquet": {
+      "sha256": "431ec79170a914e37f7672bb506d2a26150dc8620658f95252b8de2a30501909",
+      "bytes": 25941219,
+      "rows": 1682
+    },
+    "train/science.parquet": {
+      "sha256": "caba2588d6b36ac6264eac4c91692ef06b32613ed28dd5967d8b68869582fb31",
+      "bytes": 28769735,
+      "rows": 9000
+    }
+  },
+  "revision": "6983ef20110666021d03e214cfb4ab18cbf89d11"
+}
