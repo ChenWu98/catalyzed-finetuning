@@ -5,7 +5,7 @@ Reference implementation for the paper<br>
 Chen Henry Wu, Arnav Chavan, Aditi Raghunathan<br>
 Preprint 2026
 
-[Project page](https://chenwu.io/catalyzed-finetuning-web/)
+[Project page](https://ar-forum.github.io/catalyzed-finetuning-web/)
 
 ## Setup
 
